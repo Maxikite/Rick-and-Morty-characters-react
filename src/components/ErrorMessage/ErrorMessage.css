@@ -1,0 +1,12 @@
+.error-message {
+  padding: 24px;
+  border-left: 5px solid #a63d32;
+  border-radius: 8px;
+  background: #fbeceb;
+}
+
+.error-message p {
+  margin: 0 0 16px;
+  color: #7d2a21;
+  font-weight: 600;
+}

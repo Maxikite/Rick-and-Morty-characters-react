@@ -1,0 +1,64 @@
+main > h1 {
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 2px solid #0b3c42;
+  border-radius: 8px;
+  background: #0b3c42;
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #14606a;
+  border-color: #14606a;
+}
+
+.btn-secondary {
+  background: white;
+  color: #0b3c42;
+}
+
+.btn-secondary:hover {
+  background: #e8f0f1;
+  border-color: #0b3c42;
+}
+
+.btn-accent {
+  border-color: #97ce4c;
+  background: #97ce4c;
+  color: #0b3c42;
+}
+
+.btn-accent:hover {
+  border-color: #aadd62;
+  background: #aadd62;
+}
+
+.btn:disabled {
+  border-color: #9aa7a9;
+  background: #9aa7a9;
+  cursor: not-allowed;
+}
+
+.footer {
+  padding: 24px;
+  background: #0b3c42;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  text-align: center;
+}
+
+.footer a {
+  color: #97ce4c;
+}
+
+.footer a:focus-visible {
+  outline-color: #97ce4c;
+}

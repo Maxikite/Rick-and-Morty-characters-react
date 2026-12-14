@@ -1,0 +1,31 @@
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 12px 4px 10px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status-alive {
+  background: #e3f3d0;
+  color: #2f6a0f;
+}
+
+.status-dead {
+  background: #f6dcd8;
+  color: #a63d32;
+}
+
+.status-unknown {
+  background: #e8f0f1;
+  color: #4f5c5e;
+}

@@ -1,0 +1,31 @@
+.not-found {
+  padding: 48px 0;
+  text-align: center;
+}
+
+.not-found-code {
+  margin: 0;
+  color: #97ce4c;
+  font-size: clamp(88px, 22vw, 160px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  text-shadow: 0 0 28px rgba(151, 206, 76, 0.45);
+}
+
+.not-found h1 {
+  margin: 8px 0;
+}
+
+.not-found > p:not(.not-found-code) {
+  margin: 0 auto 24px;
+  max-width: 460px;
+  color: #5f6b6d;
+}
+
+.not-found-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}

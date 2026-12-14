@@ -1,0 +1,56 @@
+.character-card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.character-card-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: #e8f0f1;
+}
+
+.character-card-body {
+  padding: 14px 16px 16px;
+}
+
+.character-card-body h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.character-card-body p {
+  margin: 10px 0 0;
+  color: #5f6b6d;
+}
+
+.character-card-body h2 a {
+  color: #0b3c42;
+  text-decoration: none;
+}
+
+.character-card-body h2 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+
+.character-card:hover {
+  box-shadow: 0 4px 14px rgba(11, 60, 66, 0.18);
+}
+
+.character-card:focus-within {
+  outline: 3px solid #0b3c42;
+  outline-offset: 2px;
+}
+
+.character-card-body h2 a:focus-visible {
+  outline: none;
+}

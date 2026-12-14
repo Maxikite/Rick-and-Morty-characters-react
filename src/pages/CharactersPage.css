@@ -1,0 +1,28 @@
+.characters-count {
+  margin: 0 0 16px;
+  color: #5f6b6d;
+  font-weight: 600;
+}
+
+.characters-empty {
+  padding: 40px 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.characters-empty p {
+  margin: 0 0 8px;
+  color: #5f6b6d;
+}
+
+.characters-empty p:first-child {
+  color: #0b3c42;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.characters-empty .btn {
+  margin-top: 16px;
+}

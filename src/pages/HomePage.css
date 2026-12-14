@@ -1,0 +1,97 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+  padding: 24px 0 8px;
+}
+
+.hero-text h1 {
+  margin: 0 0 16px;
+  font-size: clamp(36px, 6vw, 58px);
+  line-height: 1.04;
+  letter-spacing: -0.025em;
+}
+
+.hero-text p {
+  max-width: 46ch;
+  margin: 0 0 28px;
+  color: #3f4d4f;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.portal {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  filter: drop-shadow(0 0 26px rgba(151, 206, 76, 0.55));
+}
+
+.portal-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(#97ce4c, #e2fbb4, #3f8a2a, #b8f06a, #1f5f33, #97ce4c);
+  -webkit-mask: radial-gradient(circle, transparent 56%, #000 58%);
+  mask: radial-gradient(circle, transparent 56%, #000 58%);
+  animation: portal-spin 16s linear infinite;
+}
+
+.portal-ring-back {
+  inset: 5%;
+  opacity: 0.7;
+  animation-direction: reverse;
+  animation-duration: 24s;
+}
+
+.portal-core {
+  position: absolute;
+  inset: 11%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: radial-gradient(circle, #14606a 0%, #0b3c42 55%, #06262b 100%);
+}
+
+.portal-core img {
+  width: 46%;
+  height: auto;
+  aspect-ratio: 1;
+  margin: 0 -3% 14%;
+  border: 3px solid #0b3c42;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #14606a;
+}
+
+@keyframes portal-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portal-ring {
+    animation: none;
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .portal {
+    width: min(100%, 280px);
+  }
+}

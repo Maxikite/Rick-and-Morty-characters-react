@@ -1,0 +1,30 @@
+.loader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 48px 0;
+  color: #5f6b6d;
+  font-weight: 600;
+}
+
+.loader-spinner {
+  width: 28px;
+  height: 28px;
+  border: 4px solid #d6e6b8;
+  border-top-color: #4f8a1e;
+  border-radius: 50%;
+  animation: loader-spin 0.9s linear infinite;
+}
+
+@keyframes loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader-spinner {
+    animation-duration: 3s;
+  }
+}

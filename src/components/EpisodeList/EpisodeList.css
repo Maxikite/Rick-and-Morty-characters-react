@@ -1,0 +1,27 @@
+.episodes {
+  columns: 2 280px;
+  column-gap: 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.episodes li {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e3e9ea;
+  break-inside: avoid;
+}
+
+.episode-code {
+  flex: none;
+  min-width: 64px;
+  color: #4f8a1e;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.episodes-empty {
+  color: #5f6b6d;
+}
